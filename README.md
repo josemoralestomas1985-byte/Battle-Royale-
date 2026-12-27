@@ -2,27 +2,32 @@
 
 Juego battle royale 2D visto desde arriba para móvil y navegador, original, sin marcas ni materiales de otros juegos. Está pensado para jugar en **horizontal**, con más campo de visión lateral; si el móvil está en vertical, el juego te pide girarlo.
 
-Empezáis **30 combatientes** en un avión que cruza entera una isla grande con pueblos, hierba, árboles, rocas, casas y caminos. Mira el mapa abajo a la derecha y toca **SALTAR** donde quieras caer; en los pueblos hay mejor botín. Empiezas con pistola; por el mapa hay botín: escopeta, rifle y francotirador, munición, botiquines, chaleco y casco. Los otros 29 los controla la máquina: se mueven, recogen, se enfrentan entre ellos y contigo. La **zona segura se cierra por fases** y fuera de ella pierdes vida. Gana el último en pie.
+Empezáis **30 combatientes** en un avión que cruza entera una isla grande con pueblos, hierba, árboles, rocas, casas y caminos. Mira el mapa abajo a la derecha y toca **SALTAR** donde quieras caer; en los pueblos hay mejor botín. Empiezas con pistola y puedes llevar **dos armas**; por el mapa hay botín: escopeta, subfusil, rifle y francotirador, munición, botiquines, chaleco y casco. Los otros 29 los controla la máquina: se mueven, recogen, se enfrentan entre ellos y contigo. La **zona segura se cierra por fases** y fuera de ella pierdes vida. Gana el último en pie.
 
 ## Cómo se juega
 
 - **Pantalla horizontal**: al instalarla como app se abre en horizontal; en el navegador, gira el móvil cuando te lo pida. La cámara muestra más isla a izquierda y derecha.
 - **Joystick izquierdo MOVER**: moverte por la isla, con la cámara siguiéndote. Es grande, semitransparente y cómodo para el pulgar.
-- **Joystick derecho APUNTAR 🎯**: apuntar y disparar, como en los shooters móviles. Arrástralo en la dirección que quieras: una flecha dorada marca hacia dónde disparas, tu personaje gira hacia ahí y dispara sin parar con la cadencia de su arma mientras lo mantengas; al soltarlo, deja de disparar. Puedes moverte y disparar a la vez, en direcciones distintas.
-- **CURAR ✚**: botón redondo grande junto al joystick de apuntar; usa un botiquín y recuperas vida.
-- **COGER 🔫**: botón redondo grande que aparece junto a un arma para cambiarla por la tuya; las armas mejores se recogen al pasar por encima, igual que munición, botiquines, chaleco y casco.
-- En pantalla: vivos, tus eliminaciones, vida, blindaje, arma, munición y botiquines.
+- **Joystick derecho APUNTAR 🎯**: apuntar y disparar, como en los shooters móviles. Arrástralo en la dirección que quieras: una flecha dorada marca hacia dónde disparas y tu personaje gira hacia ahí. Las armas automáticas (subfusil y rifle) disparan mientras lo mantengas; las de tiro a tiro (pistola, escopeta y francotirador) disparan una vez por arrastre: suelta y vuelve a arrastrar para el siguiente tiro. Puedes moverte y disparar a la vez, en direcciones distintas, y tocar los botones con otro dedo sin soltar los joysticks.
+- **CURAR ✚**: botón redondo grande junto al joystick de apuntar; usa un botiquín y recuperas vida. Si no puedes curarte, el juego te dice por qué.
+- **RECARGA ↻**: recarga el cargador con tus balas de reserva; cada arma tarda lo suyo. Al quedarte sin balas en el cargador, recarga sola.
+- **CAMBIAR ⇄**: alterna entre tus dos armas. La segunda arma se guarda sola al pasar por encima de ella.
+- **COGER 🔫**: botón que aparece junto a un arma cuando ya llevas dos o ya tienes esa, para cambiarla por la que llevas en la mano. Munición, botiquines, chaleco y casco se recogen al pasar por encima.
+- En pantalla: vivos, tus eliminaciones, vida, blindaje, tus dos armas, balas del cargador y de reserva, y botiquines.
 - **Mapa abajo a la derecha**: grande durante el vuelo, con la ruta del avión y los pueblos, y como minimapa durante la partida con la zona segura y tu posición. El botón **SALTAR 🪂** queda a la izquierda para no taparlo.
 - Sonido con interruptor y vibración al disparar y recibir daño.
 - Al terminar verás tu puesto o la victoria «¡Último en pie!», con récord guardado en el dispositivo: mejor puesto, victorias y más eliminaciones.
-- En ordenador también funciona con WASD o flechas, espacio para disparar y H para curarte.
+- En ordenador también funciona con WASD o flechas, espacio para disparar, H para curarte, R para recargar y Q para cambiar de arma.
 
 ## Armas
 
-- **Pistola**: equilibrada, con la que empiezas.
-- **Escopeta**: muchos perdigones, devastadora de cerca.
-- **Rifle**: rápido y de buen alcance.
-- **Francotirador**: daño enorme y el mayor alcance, pero lento.
+Cada arma dispara como dispara esa arma, con su sonido, su fogonazo y su retroceso:
+
+- **Pistola**: tiro a tiro, sonido seco, cargador de 12. Con la que empiezas.
+- **Escopeta**: tiro a tiro, 7 perdigones en abanico, sonido grave y retroceso fuerte; devastadora de cerca y floja de lejos. Cargador de 5.
+- **Subfusil**: automática rapidísima y dispersa, ideal de cerca; de lejos pierde fuerza. Cargador de 32.
+- **Rifle**: automático, rápido, preciso y de buen alcance. Cargador de 30.
+- **Francotirador**: tiro a tiro, bala rapidísima, daño enorme, sonido fuerte con eco y línea de mira roja al apuntar; lento entre tiro y tiro. Cargador de 5.
 
 El chaleco reduce el daño un 30 % y el casco un 20 %.
 
