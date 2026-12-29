@@ -17,9 +17,9 @@ Todo el botín bueno tiene rareza, con su color en el suelo y en pantalla:
 ## Cómo se juega
 
 - **Pantalla horizontal**: al instalarla como app se abre en horizontal; en el navegador, gira el móvil cuando te lo pida. La cámara muestra más isla a izquierda y derecha.
-- **Joystick izquierdo APUNTAR 🎯**: apuntar y disparar. Arrástralo en la dirección que quieras: una flecha dorada marca hacia dónde disparas y tu personaje gira hacia ahí.
-- **Joystick derecho MOVER**: moverte por la isla, con la cámara siguiéndote. Es grande, semitransparente y cómodo para el pulgar. Las armas automáticas (subfusil y rifle) disparan mientras lo mantengas; las de tiro a tiro (pistola, escopeta y francotirador) disparan una vez por arrastre: suelta y vuelve a arrastrar para el siguiente tiro. Puedes moverte y disparar a la vez, en direcciones distintas, y tocar los botones con otro dedo sin soltar los joysticks.
-- **CURAR ✚**: botón redondo grande en la fila de botones sobre el joystick de moverse; usa un botiquín y recuperas vida. Si no puedes curarte, el juego te dice por qué.
+- **Joystick izquierdo MOVER 🕹️**: moverte por la isla, con la cámara siguiéndote. La dirección en la que lo empujes es también la de apuntado: una flecha dorada marca hacia dónde mira tu personaje, y al soltarlo se mantiene la última dirección. Es grande, semitransparente y cómodo para el pulgar.
+- **Joystick derecho DISPARAR 🔫**: el gatillo. Disparas en la dirección a la que apunta el joystick izquierdo, lo arrastres hacia donde lo arrastres; su dirección no cambia el disparo. Tiene zona muerta para no disparar sin querer. Las armas automáticas (subfusil y rifle) disparan mientras lo mantengas; las de tiro a tiro (pistola, escopeta y francotirador) disparan una vez por arrastre: suelta y vuelve a arrastrarlo para el siguiente tiro. Puedes moverte y disparar a la vez, y tocar los botones con otro dedo sin soltar los joysticks.
+- **CURAR ✚**: botón redondo grande en la fila de botones sobre el joystick de disparar; usa un botiquín y recuperas vida. Si no puedes curarte, el juego te dice por qué.
 - **RECARGA ↻**: recarga el cargador con tus balas de reserva; cada arma tarda lo suyo. Al quedarte sin balas en el cargador, recarga sola.
 - **CAMBIAR ⇄**: alterna entre tus dos armas. La segunda arma se guarda sola al pasar por encima de ella.
 - **COGER 🔫**: botón que aparece junto a un arma cuando ya llevas dos o ya tienes esa, para cambiarla por la que llevas en la mano. Munición, botiquines, chaleco, casco y accesorios se recogen al pasar por encima.
