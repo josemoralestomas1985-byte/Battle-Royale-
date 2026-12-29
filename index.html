@@ -26,11 +26,11 @@ html,body{margin:0;width:100%;height:100dvh;overflow:hidden;background:#16240f;f
 #arma{right:max(10px,env(safe-area-inset-right));top:58px;text-align:right;background:var(--panel);border:1px solid rgba(255,255,255,.28);box-shadow:0 4px 18px rgba(0,0,0,.28);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);border-radius:14px;padding:7px 12px;font-size:clamp(13px,2.4vmin,16px);line-height:1.35}
 #arma b{font-size:clamp(16px,3.2vmin,20px)}
 #joy,#joyAim{width:var(--joy);height:var(--joy);border-radius:50%;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);box-shadow:0 8px 24px rgba(0,0,0,.34),inset 0 0 0 1px rgba(255,255,255,.18),inset 0 -12px 24px rgba(0,0,0,.18);touch-action:none}
-#joy{left:max(18px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.20),rgba(255,255,255,.07) 58%,rgba(0,0,0,.16));border:2px solid rgba(255,255,255,.48)}
+#joy{right:calc(var(--mini) + 30px);bottom:max(16px,env(safe-area-inset-bottom));background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.20),rgba(255,255,255,.07) 58%,rgba(0,0,0,.16));border:2px solid rgba(255,255,255,.48)}
 #joy:before,#joyAim:before{content:'';position:absolute;left:50%;top:50%;width:34%;height:34%;transform:translate(-50%,-50%);border-radius:50%;border:1px dashed rgba(255,255,255,.34);pointer-events:none}
 #joyKnob,#joyAimKnob{position:absolute;left:29%;top:29%;width:42%;height:42%;border-radius:50%;pointer-events:none;transition:box-shadow .12s,filter .12s;will-change:left,top}
 #joyKnob{background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.96),rgba(255,255,255,.58) 42%,rgba(190,205,190,.42));border:2px solid rgba(255,255,255,.78);box-shadow:0 6px 14px rgba(0,0,0,.38),inset 0 -7px 12px rgba(0,0,0,.16)}
-#joyAim{right:calc(var(--mini) + 30px);bottom:max(16px,env(safe-area-inset-bottom));background:radial-gradient(circle at 50% 42%,rgba(255,105,80,.30),rgba(200,40,30,.17) 58%,rgba(80,0,0,.20));border:2px solid rgba(255,135,115,.72)}
+#joyAim{left:max(18px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));background:radial-gradient(circle at 50% 42%,rgba(255,105,80,.30),rgba(200,40,30,.17) 58%,rgba(80,0,0,.20));border:2px solid rgba(255,135,115,.72)}
 #joyAim.activo{box-shadow:0 0 0 4px rgba(255,90,70,.18),0 8px 26px rgba(0,0,0,.38),inset 0 0 24px rgba(255,80,55,.28)}
 #joyAimKnob{background:radial-gradient(circle at 34% 28%,#ffd2c7,rgba(255,105,82,.82) 45%,rgba(180,35,25,.72));border:2px solid rgba(255,255,255,.82);box-shadow:0 6px 14px rgba(0,0,0,.40),inset 0 -7px 12px rgba(0,0,0,.20)}
 #joy.activo #joyKnob,#joyAim.activo #joyAimKnob{filter:brightness(1.12)}
@@ -84,7 +84,7 @@ html,body{margin:0;width:100%;height:100dvh;overflow:hidden;background:#16240f;f
 <div class="btn" id="sonido">🔊</div>
 <div class="hud" id="infoAvion">✈️ Toca SALTAR donde quieras caer</div>
 <div class="btn" id="saltar"><span class="icono">🪂</span><span class="texto">SALTAR</span></div>
-<div class="pantalla" id="inicio"><h1>🏆 ÚLTIMO EN PIE</h1><p>Juega en horizontal para tener más campo de visión. Battle royale 2D: empezáis <b>30 combatientes</b> en un avión que cruza una isla mucho más grande, con <b>10 pueblos con nombre</b>, para que no os encontréis enseguida. Mira el mapa abajo a la derecha y toca <b>SALTAR</b> donde quieras caer: en los pueblos hay mejor botín, pero también más rivales. El botín tiene <b>rarezas por colores</b> —blanco, verde, azul, morado y dorado—: armas mejores, chaleco y casco de nivel 1, 2 y 3, y accesorios como mira, cargador grande y silenciador. Puedes llevar dos armas. La zona segura se cierra por fases: fuera de ella pierdes vida. Gana el último en pie.</p><p>🕹️ Joystick izquierdo para moverte · 🎯 joystick derecho para apuntar y disparar en esa dirección: las automáticas disparan mientras lo mantengas y las de tiro a tiro necesitan soltar y volver a arrastrar · CURAR usa un botiquín · RECARGA recarga el cargador · CAMBIAR alterna tus dos armas. Si pasas junto a una mejora, el juego te avisa.</p><button class="grande" id="empezar">¡A la isla!</button><p id="record"></p></div>
+<div class="pantalla" id="inicio"><h1>🏆 ÚLTIMO EN PIE</h1><p>Juega en horizontal para tener más campo de visión. Battle royale 2D: empezáis <b>30 combatientes</b> en un avión que cruza una isla mucho más grande, con <b>10 pueblos con nombre</b>, para que no os encontréis enseguida. Mira el mapa abajo a la derecha y toca <b>SALTAR</b> donde quieras caer: en los pueblos hay mejor botín, pero también más rivales. El botín tiene <b>rarezas por colores</b> —blanco, verde, azul, morado y dorado—: armas mejores, chaleco y casco de nivel 1, 2 y 3, y accesorios como mira, cargador grande y silenciador. Puedes llevar dos armas. La zona segura se cierra por fases: fuera de ella pierdes vida. Gana el último en pie. Al caer aterrizas en el suelo libre más cercano: nadie queda encima de un árbol ni atrapado entre casas.</p><p>🎯 Joystick izquierdo para apuntar y disparar en esa dirección · 🕹️ joystick derecho para moverte. Las automáticas disparan mientras mantengas el izquierdo y las de tiro a tiro necesitan soltar y volver a arrastrar · CURAR usa un botiquín · RECARGA recarga el cargador · CAMBIAR alterna tus dos armas. Si pasas junto a una mejora, el juego te avisa.</p><button class="grande" id="empezar">¡A la isla!</button><p id="record"></p></div>
 <div id="girar"><div class="telefono">📱</div><h2>Gira el móvil</h2><p>Ponlo en horizontal para ver más isla, moverte mejor y apuntar con los dos pulgares.</p></div>
 <div class="pantalla" id="fin"><h1 id="finTitulo"></h1><p id="finTexto"></p><button class="grande" id="otra">Jugar otra vez</button></div>
 <script>
@@ -136,7 +136,31 @@ function obstaculoLibre(x,y,r,obs){const candidatos=(G&&G.obs===obs&&G.obsGrid)?
 function enSuelo(c){return c.estado==='suelo';}
 function libreCerca(x,y,obs){if(obstaculoLibre(x,y,24,obs))return{x,y};for(let r=40;r<420;r+=40)for(let a=0;a<6.28;a+=.7){const nx=clamp(x+Math.cos(a)*r,40,MAPA-40),ny=clamp(y+Math.sin(a)*r,40,MAPA-40);if(obstaculoLibre(nx,ny,24,obs))return{x:nx,y:ny};}return{x:clamp(x,40,MAPA-40),y:clamp(y,40,MAPA-40)};}
 function puntoLibre(obs,r){for(let i=0;i<200;i++){const x=rnd(90,MAPA-90),y=rnd(90,MAPA-90);if(obstaculoLibre(x,y,r||24,obs))return{x,y};}return{x:MAPA/2,y:MAPA/2};}
-function crearCombatiente(x,y,esJugador,nombre){return{x,y,r:17,vida:100,arma:'pistola',armas:['pistola'],armaIdx:0,cargador:ARMAS.pistola.cargador,cargadores:[ARMAS.pistola.cargador],recargaT:0,gatillo:false,rafaga:0,municion:esJugador?48:999,botiquines:1,chalecoNv:0,cascoNv:0,rareza:0,rarezas:[0],accesorios:{mira:false,cargador:false,silenciador:false},angulo:rnd(0,6.28),vel:esJugador?238:rnd(168,208),vivo:true,esJugador:!!esJugador,nombre,esperaDisparo:0,decision:0,objetivo:null,reaccion:0,fogonazo:0,retroceso:0,tx:x,ty:y,kills:0,estado:'avion',caidaT:0,saltoEn:0,color:esJugador?'#ffd94d':'hsl('+irnd(0,359)+',55%,55%)'};}
+function tieneSalida(x,y){
+ const paso=30,visitados=new Set([Math.round(x/paso)+','+Math.round(y/paso)]),cola=[[x,y]];
+ for(let i=0;i<cola.length&&visitados.size<3200;i++){const[qx,qy]=cola[i];
+  if(Math.hypot(qx-x,qy-y)>=500)return true;
+  for(const[dx,dy]of[[paso,0],[-paso,0],[0,paso],[0,-paso],[paso,paso],[paso,-paso],[-paso,paso],[-paso,-paso]]){
+   const nx=qx+dx,ny=qy+dy,k=Math.round(nx/paso)+','+Math.round(ny/paso);
+   if(nx<34||ny<34||nx>MAPA-34||ny>MAPA-34||visitados.has(k))continue;
+   if(!obstaculoLibre(nx,ny,19,G.obs))continue;
+   visitados.add(k);cola.push([nx,ny]);}}
+ return visitados.size>=3200;
+}
+function buscarPuntoLibre(x,y){
+ x=clamp(x,44,MAPA-44);y=clamp(y,44,MAPA-44);
+ if(obstaculoLibre(x,y,26,G.obs)&&tieneSalida(x,y))return{x,y};
+ let primero=null,pruebas=0;
+ for(let r=18;r<=1080;r+=18){
+  const n=Math.max(10,Math.ceil(2*Math.PI*r/22));
+  for(let i=0;i<n;i++){const a=i/n*2*Math.PI,nx=clamp(x+Math.cos(a)*r,44,MAPA-44),ny=clamp(y+Math.sin(a)*r,44,MAPA-44);
+   if(!obstaculoLibre(nx,ny,26,G.obs))continue;
+   if(!primero)primero={x:nx,y:ny};
+   if(pruebas++<80&&tieneSalida(nx,ny))return{x:nx,y:ny};}
+  if(primero&&pruebas>=80)break;}
+ return primero||{x,y};
+}
+function crearCombatiente(x,y,esJugador,nombre){return{x,y,r:17,vida:100,arma:'pistola',armas:['pistola'],armaIdx:0,cargador:ARMAS.pistola.cargador,cargadores:[ARMAS.pistola.cargador],recargaT:0,gatillo:false,rafaga:0,municion:esJugador?48:999,botiquines:1,chalecoNv:0,cascoNv:0,rareza:0,rarezas:[0],accesorios:{mira:false,cargador:false,silenciador:false},angulo:rnd(0,6.28),vel:esJugador?238:rnd(168,208),vivo:true,esJugador:!!esJugador,nombre,esperaDisparo:0,decision:0,objetivo:null,reaccion:0,fogonazo:0,retroceso:0,tx:x,ty:y,kills:0,estado:'avion',caidaT:0,saltoEn:0,escape:null,controlT:0,controlX:x,controlY:y,quiereMoverse:false,color:esJugador?'#ffd94d':'hsl('+irnd(0,359)+',55%,55%)'};}
 function nuevoJuego(){
  const obs=[],pueblos=[];
  const datosPueblos=[['Valverde',.16,.18],['Puerto Sol',.50,.14],['Monte Alto',.84,.20],['Río Claro',.22,.46],['La Vega',.55,.42],['San Roque',.86,.52],['Brisa Mar',.14,.78],['Olivar',.42,.72],['Peña Alta',.68,.82],['Cruce del Sur',.88,.86]];
@@ -182,7 +206,7 @@ function actualizarControles(){
 }
 function posicionAvion(){const a=G.avion,p=clamp(a.t/a.dur,0,1);a.x=a.x1+(a.x2-a.x1)*p;a.y=a.y1+(a.y2-a.y1)*p;return p;}
 function empezarCaida(c){
- const a=G.avion,p=libreCerca(clamp(a.x+rnd(-180,180),60,MAPA-60),clamp(a.y+rnd(-180,180),60,MAPA-60),G.obs);
+ const a=G.avion,p=buscarPuntoLibre(clamp(a.x+rnd(-180,180),60,MAPA-60),clamp(a.y+rnd(-180,180),60,MAPA-60));
  c.x=p.x;c.y=p.y;c.estado='caida';c.caidaT=c.esJugador?2.4:rnd(1.8,2.8);
  if(c.esJugador){G.fase='caida';tono(520,.25,'triangle');vibrar(60);actualizarControles();}
 }
@@ -194,7 +218,7 @@ function actualizarAvion(dt){
  for(const c of[G.jugador,...G.bots])if(c.estado==='caida'){
   c.caidaT-=dt;
   if(c.esJugador&&(joy.x||joy.y)){c.x=clamp(c.x+joy.x*150*dt,40,MAPA-40);c.y=clamp(c.y+joy.y*150*dt,40,MAPA-40);}
-  if(c.caidaT<=0){const libre=libreCerca(c.x,c.y,G.obs);c.x=libre.x;c.y=libre.y;c.estado='suelo';
+  if(c.caidaT<=0){const libre=buscarPuntoLibre(c.x,c.y);c.x=libre.x;c.y=libre.y;c.estado='suelo';c.escape=null;c.controlT=0;c.controlX=c.x;c.controlY=c.y;c.quiereMoverse=false;
    if(c.esJugador){G.fase='juego';aviso('🪂 ¡En el suelo! Busca botín');tono(740,.18,'triangle');vibrar(80);actualizarControles();}}}
 }
 function vivos(){return (G.jugador.vivo?1:0)+G.bots.filter(b=>b.vivo).length;}
@@ -223,9 +247,29 @@ function terminar(victoria,puesto){
  $('fin').style.display='flex';tono(victoria?880:180,.4,'triangle');vibrar(victoria?[80,60,160]:120);
 }
 function mover(c,dx,dy,dt){
- const nx=clamp(c.x+dx*c.vel*dt,c.r,MAPA-c.r),ny=clamp(c.y+dy*c.vel*dt,c.r,MAPA-c.r);
- if(obstaculoLibre(nx,c.y,c.r,G.obs))c.x=nx;
- if(obstaculoLibre(c.x,ny,c.r,G.obs))c.y=ny;
+ if(Math.hypot(dx,dy)<.01)return;
+ c.quiereMoverse=true;
+ if(!obstaculoLibre(c.x,c.y,c.r,G.obs)){
+  if(!c.escape||Math.hypot(c.x-c.escape.x,c.y-c.escape.y)<6)c.escape=buscarPuntoLibre(c.x,c.y);
+  const ex=c.escape.x-c.x,ey=c.escape.y-c.y,ed=Math.hypot(ex,ey)||1,paso=Math.min(ed,c.vel*dt);
+  c.x=clamp(c.x+ex/ed*paso,c.r,MAPA-c.r);c.y=clamp(c.y+ey/ed*paso,c.r,MAPA-c.r);
+  if(obstaculoLibre(c.x,c.y,c.r,G.obs))c.escape=null;
+  return;}
+ c.escape=null;
+ const intentos=[[dx,dy],[dx,0],[0,dy]];
+ const perp=[[-dy*.85,dx*.85],[dy*.85,-dx*.85]];
+ if(!c.esJugador)perp.sort((a,b)=>((c.tx-c.x)*b[0]+(c.ty-c.y)*b[1])-((c.tx-c.x)*a[0]+(c.ty-c.y)*a[1]));
+ else{const despeje=q=>{const px=c.x+q[0]*82,py=c.y+q[1]*82;
+   return obstaculoLibre(px,py,c.r+26,G.obs)?2:obstaculoLibre(px,py,c.r+12,G.obs)?1:0;};
+  perp.sort((a,b)=>despeje(b)-despeje(a));}
+ intentos.push(perp[0],perp[1]);
+ let reserva=null;
+ for(const[ix,iy]of intentos){if(!ix&&!iy)continue;
+  const nx=clamp(c.x+ix*c.vel*dt,c.r,MAPA-c.r),ny=clamp(c.y+iy*c.vel*dt,c.r,MAPA-c.r);
+  if((nx!==c.x||ny!==c.y)&&obstaculoLibre(nx,ny,c.r,G.obs)){
+   if(Math.hypot(nx-c.x,ny-c.y)>=c.vel*dt*.28){c.x=nx;c.y=ny;return;}
+   if(!reserva)reserva=[nx,ny];}}
+ if(reserva){c.x=reserva[0];c.y=reserva[1];}
 }
 function hayVision(a,b){
  const mx=(a.x+b.x)/2,my=(a.y+b.y)/2,mitad=dist(a,b)/2+160;
@@ -355,6 +399,21 @@ function actualizarBot(b,dt){
  }
  actualizarBotin(b);
 }
+function controlarAtasco(dt){
+ for(const c of[G.jugador,...G.bots]){
+  if(!c.vivo||!enSuelo(c)){c.controlT=0;c.controlX=c.x;c.controlY=c.y;c.quiereMoverse=false;continue;}
+  c.controlT=(c.controlT||0)+dt;
+  if(c.controlT<2)continue;
+  const desplazado=Math.hypot(c.x-c.controlX,c.y-c.controlY);
+  if(c.quiereMoverse&&desplazado<26){
+   const atrapado=!obstaculoLibre(c.x,c.y,c.r,G.obs)||!tieneSalida(c.x,c.y);
+   if(!c.esJugador||atrapado){
+    const p=buscarPuntoLibre(c.x,c.y);c.x=p.x;c.y=p.y;c.escape=null;
+    if(c.esJugador)aviso('🪂 Te he sacado del atasco');
+    else{const z=G.zona,a=Math.atan2(z.y-c.y,z.x-c.x)+rnd(-.7,.7);
+     c.tx=clamp(c.x+Math.cos(a)*520,60,MAPA-60);c.ty=clamp(c.y+Math.sin(a)*520,60,MAPA-60);c.decision=rnd(.8,1.6);}}}
+  c.controlT=0;c.controlX=c.x;c.controlY=c.y;c.quiereMoverse=false;}
+}
 function actualizarJugador(dt){
  const j=G.jugador;if(!j.vivo||!enSuelo(j))return;
  let mx=joy.x,my=joy.y;
@@ -398,6 +457,7 @@ function actualizar(dt){
  if(G.sacudida>0)G.sacudida=Math.max(0,G.sacudida-dt*26);
  actualizarJugador(dt);
  for(const b of G.bots)actualizarBot(b,dt);
+ controlarAtasco(dt);
  actualizarBalas(dt);comprobarFin();actualizarHUD();
 }
 function actualizarHUD(){
@@ -498,7 +558,7 @@ const joyAimEl=$('joyAim'),knobAim=$('joyAimKnob'),direccion=$('direccion');
 function joyAimMover(e){const v=vectorJoy(e,joyAimEl);joyAim.x=v.dx;joyAim.y=v.dy;joyAim.activo=v.m>.28;knobAim.style.left=(29+v.dx*29)+'%';knobAim.style.top=(29+v.dy*29)+'%';direccion.style.opacity=joyAim.activo?String(.45+v.m*.55):'0';direccion.style.transform='translateY(-50%) rotate('+Math.atan2(v.dy,v.dx)+'rad)';joyAimEl.classList.toggle('activo',joyAim.activo);}
 joyAimEl.addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();if(joyAim.id!==null)return;joyAim.id=e.pointerId;joyAimEl.setPointerCapture(e.pointerId);joyAimEl.classList.add('usado');joyAimMover(e);});
 joyAimEl.addEventListener('pointermove',e=>{if(e.pointerId===joyAim.id)joyAimMover(e);});
-const joyAimFin=e=>{if(e.pointerId===joyAim.id){joyAim.id=null;joyAim.x=0;joyAim.y=0;joyAim.activo=false;joyAimEl.classList.remove('activo');direccion.style.opacity='0';knobAim.style.left='29%';knobAim.style.top='29%';}};
+const joyAimFin=e=>{if(e.pointerId===joyAim.id){joyAim.id=null;joyAim.x=0;joyAim.y=0;joyAim.activo=false;if(G){G.jugador.gatillo=false;G.jugador.rafaga=0;}joyAimEl.classList.remove('activo');direccion.style.opacity='0';knobAim.style.left='29%';knobAim.style.top='29%';}};
 joyAimEl.addEventListener('pointerup',joyAimFin);joyAimEl.addEventListener('pointercancel',joyAimFin);
 function boton(id,accion){
  const el=$(id);
@@ -522,6 +582,6 @@ addEventListener('keydown',e=>{teclas[e.key.toLowerCase()]=true;if(e.key.toLower
 addEventListener('keyup',e=>teclas[e.key.toLowerCase()]=false);
 try{const rec=JSON.parse(localStorage.getItem('ultimo_en_pie_record')||'null');if(rec)$('record').textContent='🏅 Mejor puesto #'+rec.mejorPuesto+' · Victorias '+rec.victorias+' · Más eliminaciones '+rec.masKills;}catch(e){}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-window.__BR_TEST__={ARMAS,RAREZAS,RED_CHALECO,RED_CASCO,reduccion,cargadorMax,botinCercano,nombreBotin,esMejora,MAPA,joy,joyAim,get ESCALA(){return ESCALA;},get VW(){return VW;},get VH(){return VH;},nuevoJuego,saltarJugador,actualizarAvion,actualizar,actualizarJugador,disparar,recargar,cambiarArma,actualizarBalas,danar,curar,recoger,actualizarZona,comprobarFin,vivos,get G(){return G;}};
+window.__BR_TEST__={ARMAS,RAREZAS,RED_CHALECO,RED_CASCO,reduccion,cargadorMax,botinCercano,nombreBotin,esMejora,MAPA,joy,joyAim,get ESCALA(){return ESCALA;},get VW(){return VW;},get VH(){return VH;},nuevoJuego,saltarJugador,actualizarAvion,actualizar,actualizarJugador,buscarPuntoLibre,tieneSalida,mover,controlarAtasco,obstaculoLibre,disparar,recargar,cambiarArma,actualizarBalas,danar,curar,recoger,actualizarZona,comprobarFin,vivos,get G(){return G;}};
 requestAnimationFrame(bucle);
 </script></body></html>
